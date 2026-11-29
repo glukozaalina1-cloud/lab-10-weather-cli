@@ -41,6 +41,6 @@ python -m unittest discover tests -v
 
 ## Автор
 
-- Автор: **впишите ФИО**
-- Группа: **впишите группу**
+- Автор: **Зиганшина Алина Руслановна**
+- Группа: **ИТ-3**
 - GitHub: https://github.com/glukozaalina1-cloud/lab-10-weather-cli
